@@ -221,3 +221,46 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------- Project-specific ----------
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
+
+# Datasets: ignore downloaded ones, keep my own test sets
+data/*
+!data/.gitkeep
+!data/README.md
+!data/test_sets/
+
+# Model weights and checkpoints
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.mlpackage/
+*.mlmodelc/
+finetuning/outputs/
+finetuning/checkpoints/
+
+# Audio (FLEURS, Common Voice, noise clips, my own recordings)
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# Experiment tracking
+wandb/
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
