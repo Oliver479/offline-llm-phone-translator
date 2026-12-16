@@ -177,6 +177,22 @@ offline-llm-phone-translator/
 - A finished, working version beats a big unfinished one.
 - Measure first, then improve.
 
+## How I work
+
+I work alone on this project, but I still use a proper branching and review flow so the history stays clean and every change is traceable.
+
+- **`main`**: stable versions only. Updated at the end of each phase and tagged (e.g. `v0.1-translation-benchmark`).
+- **`dev`**: where finished work comes together.
+- **Work branches**: created from `dev` for every issue, named by type:
+  - `feature/...` for new functionality
+  - `fix/...` for bug fixes
+  - `docs/...` for documentation
+  - `experiment/...` for benchmarks and tests that might not work out
+
+Each branch goes back into `dev` through a pull request that references its issue and, for benchmarks, includes the main numbers. After merging, the branch is deleted.
+
+Planning happens on the [project board](https://github.com/users/Oliver479/projects/1/views/1): **Backlog → Ready → In progress → In review → Done**. Issues are grouped into milestones, one per phase.
+
 ## License
 
 [MIT](LICENSE). This covers the code in this repo. The models keep their own licences, and model weights aren't included here.
